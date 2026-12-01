@@ -46,8 +46,8 @@ modules:
   - name: libuinameslist
     sources:
       - type: archive
-        url: https://github.com/fontforge/libuninameslist/releases/download/20260107/libuninameslist-dist-20260107.tar.gz
-        sha256: aadfaf62a96f20914d8dd248e8f19325471ead0cf3133b2f8ae0624c2da3657b
+        url: https://github.com/fontforge/libuninameslist/releases/download/20260918/libuninameslist-dist-20260918.tar.gz
+        sha256: deb2ec02640c232a4bc333c2cd301ee6b286914eeeb0ccc31ccafe326aed0029
         x-checker-data:
           type: json
           url: https://api.github.com/repos/fontforge/libuninameslist/releases/latest
@@ -64,8 +64,8 @@ modules:
       - -DCMAKE_POLICY_VERSION_MINIMUM=3.5
     sources:
       - type: archive
-        url: https://github.com/google/woff2/archive/v1.0.2.tar.gz
-        sha256: add272bb09e6384a4833ffca4896350fdb16e0ca22df68c0384773c67a175594
+        url: https://github.com/google/woff2/archive/v1.0.3.tar.gz
+        sha256: d57762026a77a83f85f6fac7b73fbf431e3258305cdfd8497447bad5b36f36c3
         x-checker-data:
           type: anitya
           project-id: 17587
