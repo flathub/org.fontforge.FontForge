@@ -19,8 +19,8 @@ modules:
       - -Dbuild-documentation=false
     sources:
       - type: archive
-        url: https://download.gnome.org/sources/libsigc++/2.12/libsigc++-2.12.1.tar.xz
-        sha256: a9dbee323351d109b7aee074a9cb89ca3e7bcf8ad8edef1851f4cf359bd50843
+        url: https://github.com/libsigcplusplus/libsigcplusplus/releases/download/2.12.2/libsigc%2B%2B-2.12.2.tar.xz
+        sha256: 7d4cdf1e4332ebfee8085ad960075045e7763cb291b3ccf4744d7cbf08a22b75
         x-checker-data:
           type: anitya
           project-id: 311642
@@ -50,8 +50,8 @@ modules:
       - -Dbuild-examples=false
     sources:
       - type: archive
-        url: https://download.gnome.org/sources/glibmm/2.66/glibmm-2.66.8.tar.xz
-        sha256: 64f11d3b95a24e2a8d4166ecff518730f79ecc27222ef41faf7c7e0340fc9329
+        url: https://download.gnome.org/sources/glibmm/2.66/glibmm-2.66.10.tar.xz
+        sha256: 2b61780203aed98e701d3ea57c8f353e7c8ada9706a79be782f6c5153dd035c0
         x-checker-data:
           type: anitya
           project-id: 369440
